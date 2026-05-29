@@ -46,10 +46,10 @@ Compliance should protect people, not bury teams in paperwork. This lab helps or
 - [Sentinel AI Operations Lab](https://github.com/bconsultmd/sentinel-ai-operations)
 - [Beyond Consultants AI Crew Lab](https://github.com/bconsultmd/beyond-consultants-ai-crew)
 - [Groundwork Real Estate AI Lab](https://github.com/bconsultmd/groundwork-real-estate-ai)
-- [CI² Community Infrastructure Lab](https://github.com/bconsultmd/ci-squared-community-infrastructure)
+- [Community development and infrastructure projects Community Infrastructure Lab](https://github.com/bconsultmd/ci-squared-community-infrastructure)
 - [Automated Security Compliance Lab](https://github.com/bconsultmd/automated-security-compliance)
 - [Secure Contact Center Modernization Lab](https://github.com/bconsultmd/secure-contact-center-modernization)
-- [Neighborhood Capital AI Platform Lab](https://github.com/bconsultmd/neighborhood-capital-ai-platform)
+- [Community Development and Infrastructure Projects Lab](https://github.com/bconsultmd/neighborhood-capital-ai-platform)
 - [GovTech Mission Control Template Lab](https://github.com/bconsultmd/govtech-mission-control-template)
 
 ## Work With Us
